@@ -1,0 +1,54 @@
+
+<html>
+<head>
+    <title>Form Pelanggan</title>
+    <link rel="stylesheet" href="sumatifSM2(2).css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Form Pelanggan</h2>
+
+    <form>
+        <label>Nama:</label>
+        <input type="text" id="nama">
+		
+		<label>Kelas:</label>
+        <input type="text" id="kelas">
+
+        <label>Umur:</label>
+        <br>
+        <input type="checkbox" id="u1" value="10-12">10-12
+        <input type="checkbox" id="u2" value="13-15">13-15
+        <input type="checkbox" id="u3" value="16-17">16-17
+
+        <br><br>
+
+        <label>Jenis Kelamin:</label>
+        <br>
+        <input type="radio" name="gender" id="l" value="Laki-laki"> Laki-laki 
+        <input type="radio" name="gender" id="p" value="Perempuan"> Perempuan
+
+        <br><br>
+
+        <label>Tingkatan:</label>
+        <br>
+        <input type="radio" name="tingkat" id="sd" value="SD"> SD 
+        <input type="radio" name="tingkat" id="smp" value="SMP"> SMP
+        <input type="radio" name="tingkat" id="sma" value="SMA"> SMA
+
+        <br><br>
+
+        <div class="buttons">
+            <button type="reset" onclick="Clear">Clear</button>
+            <button type="button" onclick="tampilData()">OK</button>
+        </div>
+    </form>
+
+    <div id="output"></div>
+</div>
+
+<script src="sumatifSM2(2).js"></script>
+
+</body>
+</html>

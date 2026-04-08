@@ -1,0 +1,41 @@
+ body {
+    background: #f7d0f4;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    .container {
+		    background-color:#fce8fb;
+            width: 350px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        .buttons {
+            margin-top: 15px;
+            text-align: center;
+        }
+		button{
+			padding: 8px 15px;
+			border:none;
+			border-radius: 5px;
+			cursor:pointer;
+		}
+		.Clear{
+			background:#fa0202;
+			color:white;
+		}
+		.OK{
+			background:#fa0202;
+		    color:color;
+		}
